@@ -119,3 +119,22 @@ def comprimir(linha):
             inicio = i
     return trechos
 
+
+def montar_relatorio(titulo, m, linha):
+    txt = ["=" * 60, titulo, "=" * 60]
+    txt.append("Tempo de retorno de cada processo:")
+    for id_ in sorted(m["retornos"]):
+        txt.append(f" P{id_}: retorno = {m['retornos'][id_]} ms | "
+                   f"espera total = {m['esperas'][id_]} ms | 
+                   f"espera ate o 1o acesso = {m['primeiro'][id_]} ms")
+    txt.append(f"Tepmo medio de retorno: {m['retorno_medio']:.2f} ms")
+    txt.append(f"Tempo medio de espera pela CPU (total em fila) {m['espera_media']:.2f} ms")
+    txt.append(f"Tempo medio ate o 1o acesso a CPU: {m['primeiro_medio']:.2f} ms")
+    txt.append(f"Numero de chaveamentos: {m['trocas']}")
+    txt.append(f"Overhead de chaveamento: {m['overhead']:.4f} ({m['overhead'] * 100:.2f}%)")
+    txt.append(f"Tempo total para executar todos os processos: {m['total']} ms")
+    txt.append(f"Linha do tempo da CPU:")
+    for
+    
+
+                

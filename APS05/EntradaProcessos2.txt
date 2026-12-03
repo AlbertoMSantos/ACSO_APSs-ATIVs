@@ -1,0 +1,7 @@
+4,4,2
+1,2,1,6
+2,2,1,5
+3,4,0,3
+4,40,1,2
+nProc,quantum,tTroca
+ID,Tch,Prio,Tcpu
